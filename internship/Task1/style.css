@@ -1,0 +1,67 @@
+/* ---- Reset ---- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---- Overall Styling ---- */
+body {
+    font-family: "Inter", sans-serif;
+    background: #f5f5f7;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+/* ---- Card ---- */
+.container {
+    max-width: 500px;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* ---- Profile Image ---- */
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid #e5e5e5;
+}
+
+/* ---- Name ---- */
+.name {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* ---- Bio ---- */
+.bio {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* ---- Smooth Fade-in ---- */
+.container {
+    opacity: 0;
+    transform: translateY(10px);
+    animation: fadeIn 0.7s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

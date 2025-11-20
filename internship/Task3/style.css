@@ -1,0 +1,28 @@
+/* Clean, minimal styling */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.4s ease;
+    background: #f3f3f3;
+}
+
+#colorBtn {
+    padding: 12px 24px;
+    border: none;
+    background: #333;
+    color: white;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#colorBtn:hover {
+    background: #000;
+}
+    
